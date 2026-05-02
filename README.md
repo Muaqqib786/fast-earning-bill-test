@@ -1,1 +1,0 @@
-# fast-earning-bill-test
